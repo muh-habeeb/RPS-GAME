@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>RPS GAME</title>
+  </head>
+  <body>
+    <div class="container">
+      <h2>rock paper scissors</h2>
+      <div class="option_container">
+        <!-- image url and file name create a folder images and add these images with rename -->
+        <button class="circle" onclick="check('rock')">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/7480/7480279.png"
+          />
+          <!-- or -->
+          <img src="./images/asteroid.png"  />
+        </button>
+        <button class="circle" onclick="check('paper')">
+          <img
+          src="https://cdn-icons-png.flaticon.com/512/737/737804.png"
+          />
+          <!-- or -->
+          <img src="./images/paper.png"  />
+        </button>
+        <button class="circle" onclick="check('scissor')">
+          <img
+          src="https://cdn-icons-png.flaticon.com/512/10513/10513990.png"
+          />
+          <!-- or -->
+          <img src="./images/scissor.png"  />
+        </button>
+      </div>
+      <div class="information">
+        <div class="results">
+          result: <span class="result" id="result"></span>
+        </div>
+        <div class="scores">
+          <div class="score">Computer Score: <span id="cScore"></span></div>
+          <div class="score">Your Score: <span id="yScore"></span></div>
+          <div class="score">Total Ties: <span id="tScore"></span></div>
+        </div>
+      </div>
+      <div class="buttons">
+        <button class="autoPlay" id="autoPlay">auto play</button
+        ><button class="stopPlay" id="stopAutoPlay">stop autoplay</button
+        ><button class="resetBtn" id="resetBtn">reset</button>
+      </div>
+      <span class="note">
+        <h4>Note:</h4>
+        you can also play using
+        <h3>R P S</h3>
+        keys
+      </span>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
